@@ -50,7 +50,9 @@ li {
   font-size: 18px
 }
 
-
+a:hover {
+  color: skyblue;
+}
 
 footer {
   padding: 20px;
